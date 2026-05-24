@@ -1,0 +1,22 @@
+
+Improved Model Report
+
+Model: Linear SVM
+Dataset: CIFAR-10
+Feature Extraction:
+- HOG Feature
+- Color Histogram
+
+Training Samples: 30000
+Testing Samples: 5000
+Feature Vector Size: 372
+Accuracy: 54.48%
+
+Description:
+This experiment improves the baseline SVM approach by using handcrafted image features.
+
+HOG features are used to extract shape and edge orientation information.
+Color histograms are used to capture color distribution from RGB channels.
+Both features are combined and normalized before training the SVM classifier.
+
+This approach is expected to perform better than raw grayscale pixel features because it provides more meaningful visual information for image classification.
