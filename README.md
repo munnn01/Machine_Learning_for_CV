@@ -1,4 +1,4 @@
-# Machine_Learning_for_CV
+# Feature-Based Image Classification with Linear SVM
 ## Overview
 
 This project demonstrates how traditional machine learning can be applied to computer vision tasks.
